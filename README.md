@@ -1,12 +1,16 @@
-# React + Vite
+# Nested Checkbox
+### 📌 Intended Behavior
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="986" height="307" alt="Screenshot 2025-09-01 001106" src="https://github.com/user-attachments/assets/7a4c8199-8d6c-4dc9-b5e2-102e4cec7114" />
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Select All Checkbox**
+    - When checked: All categories (Fruits, Vegetables) and all individual items should be checked.
+    - When unchecked: All should be deselected.
+2. **Parent Category Checkbox (e.g., Fruits / Vegetables)**
+    - When checked: All child items under that category should be checked.
+    - When unchecked: All child items under that category should be unchecked.
+3. **Child Checkbox (e.g., Apple, Banana, Carrot, etc.)**
+    - When individual items are selected, the parent should automatically reflect the correct state:
+        - **All children selected** → Parent should be checked.
+        - **Some children selected** → Parent should be in an **indeterminate state**.
+        - **No children selected** → Parent should be unchecked.
